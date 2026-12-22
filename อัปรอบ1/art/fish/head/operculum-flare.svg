@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="170 -137 194 296" data-anchor="208 -86" data-flare-degrees="45" data-anatomy-version="2">
+<title>Operculum · 45 degree flare</title>
+<desc>Anatomy v2. The resting plate opens45degrees around preserved208,-86 hinge. Smooth highlights, dark head pigment and a thin dark branchiostegal hem; no reticulated scales on the head.</desc>
+<defs><clipPath id="operculum-flare-clip"><path d="M185 -108 C233 -126 293 -103 321 -61 C345 -20 351 56 333 120 C316 143 284 148 253 132 C225 114 207 97 198 83 C223 50 238 5 229 -36 C223 -68 205 -95 185 -108Z"/></clipPath></defs>
+<g id="fill" fill="#ffffff"><path data-anatomy="silhouette" d="M185 -108 C233 -126 293 -103 321 -61 C345 -20 351 56 333 120 C316 143 284 148 253 132 C225 114 207 97 198 83 C223 50 238 5 229 -36 C223 -68 205 -95 185 -108Z"/></g>
+<g id="shade" fill="#000000" clip-path="url(#operculum-flare-clip)"><path d="M185 -108 C233 -126 293 -103 321 -61 C345 -20 351 56 333 120 C316 143 284 148 253 132 C225 114 207 97 198 83 C223 50 238 5 229 -36 C223 -68 205 -95 185 -108Z" opacity=".3"/><path opacity=".19" d="M184 -109 Q256 -135 321 -61 C283 -91 226 -94 198 -89Z"/><path opacity=".31" d="M310 -80 C348 -22 356 62 333 120 C316 143 284 148 253 132 L267 113 Q313 133 321 78 C330 17 322 -41 310 -80Z"/><path opacity=".42" d="M198 83 Q256 132 303 130 L331 117 Q316 154 282 141 Q225 125 198 83Z"/></g>
+<g id="shine" fill="#ffffff" clip-path="url(#operculum-flare-clip)"><path opacity=".34" d="M204 -99 C240 -107 276 -87 294 -63 C262 -85 230 -85 210 -82Z"/><path opacity=".23" d="M287 -50 Q315 -9 309 40 Q300 1 283 -24Z"/><path opacity=".15" d="M228 72 Q267 102 302 106 Q285 125 260 111Z"/></g>
+<g id="line" fill="none" stroke="#172e36" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#operculum-flare-clip)"><path d="M320 -61 C343 -15 349 61 331 119 Q312 145 280 135" stroke-width="2.8" opacity=".85"/><path d="M199 84 Q236 127 281 140" stroke-width="2.1" opacity=".66"/><path d="M216 -91 Q260 -76 280 -49 M254 70 Q277 96 302 101" stroke-width="1.35" opacity=".28"/></g>
+
+</svg>

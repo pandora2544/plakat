@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="170 -126 148 270" data-anchor="208 -86" data-anatomy-version="2">
+<title>Operculum · resting cover</title>
+<desc>Anatomy v2. Smooth unscaled gill plate, dark dorsal pigment and fine branchiostegal rim below. Rear edge x290–304, preserved pivot208,-86. Species bars sit inside this plate at x215–277.</desc>
+<defs><clipPath id="operculum-clip"><path d="M185 -108 C226 -117 269 -96 287 -64 C307 -25 310 56 281 123 C255 131 218 110 198 83 C223 51 238 7 229 -36 C223 -68 205 -95 185 -108Z"/></clipPath></defs>
+<g id="fill" fill="#ffffff"><path data-anatomy="silhouette" d="M185 -108 C226 -117 269 -96 287 -64 C307 -25 310 56 281 123 C255 131 218 110 198 83 C223 51 238 7 229 -36 C223 -68 205 -95 185 -108Z"/></g>
+<g id="shade" fill="#000000" clip-path="url(#operculum-clip)"><path d="M185 -108 C226 -117 269 -96 287 -64 C307 -25 310 56 281 123 C255 131 218 110 198 83 C223 51 238 7 229 -36 C223 -68 205 -95 185 -108Z" opacity=".31"/><path opacity=".23" d="M179 -110 C228 -119 274 -88 287 -53 Q252 -85 208 -80Z"/><path opacity=".28" d="M282 -76 C311 -22 307 65 281 123 L263 117 C289 60 296 -16 282 -76Z"/><path opacity=".55" d="M198 83 Q240 119 281 115 L281 123 Q244 137 198 83Z"/></g>
+<g id="shine" fill="#ffffff" clip-path="url(#operculum-clip)"><path opacity=".32" d="M204 -91 C229 -94 253 -78 262 -60 C240 -75 223 -79 208 -76Z"/><path opacity=".23" d="M252 -53 C274 -29 282 6 273 36 Q269 -5 252 -31Z"/><path opacity=".15" d="M223 49 Q242 75 265 82 L258 95 Q235 88 216 65Z"/></g>
+<g id="line" fill="none" stroke="#172e36" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#operculum-clip)"><path d="M287 -65 C305 -23 307 60 280 119" stroke-width="2.7" opacity=".9"/><path d="M199 84 Q242 126 280 120" stroke-width="2.1" opacity=".72"/><path d="M200 -97 Q237 -85 254 -60" stroke-width="1.2" opacity=".26"/><path d="M244 -37 Q257 -10 254 19 M238 36 Q248 56 257 63" stroke-width="1.1" opacity=".19"/></g>
+
+</svg>

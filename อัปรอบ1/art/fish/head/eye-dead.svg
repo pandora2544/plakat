@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="66 -79 88 88" data-anchor="110 -35" data-anatomy-version="2">
+<title>Eye · clouded iris</title>
+<desc>Clouded eye at 110,-35, radius 40; fixed-colour art layer.</desc>
+<defs><radialGradient id="dead-eye-cloud" cx="34%" cy="30%"><stop stop-color="#f0f3dc"/><stop offset=".52" stop-color="#bfcec4"/><stop offset="1" stop-color="#718a86"/></radialGradient></defs>
+<g id="art"><circle cx="110" cy="-35" r="40" fill="#273d42"/><circle cx="110" cy="-35" r="35.5" fill="url(#dead-eye-cloud)"/><circle cx="108" cy="-34" r="22" fill="#566d6a" opacity="0.23"/><path d="M84 -39 Q101 -57 129 -39 Q111 -16 88 -24Z" fill="#ffffff" opacity="0.25"/><ellipse cx="96" cy="-49" rx="9" ry="6" fill="#ffffff" opacity="0.57"/></g>
+</svg>

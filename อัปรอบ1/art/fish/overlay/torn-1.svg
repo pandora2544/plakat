@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" data-mask="damage-removal" data-level="1" data-white-means="remove">
+  <title>Fin edge damage — level 1</title>
+  <desc>White means remove. Map this normalized1000by1000 mask to the target fin bounds with the trailing edge at x1000; subtract its alpha from the fin. Increasing levels create deeper and more numerous trailing-edge splits.</desc>
+  <g id="fill" fill="#ffffff"><path d="M1000 43.4 C952.39 49.88 934.88 72.56 909.55 63.49 Q939.4 81.2 1000 86.6 Z"/><path d="M1000 254.5 C946.82 262.6 918.84 290.95 887.27 279.61 Q924.47 301.75 1000 308.5 Z"/><path d="M1000 465.6 C941.25 475.32 902.8 509.34 865 495.73 Q909.55 522.3 1000 530.4 Z"/><path d="M1000 692.9 C949.6 699.38 926.86 722.06 898.41 712.99 Q931.94 730.7 1000 736.1 Z"/><path d="M1000 904 C944.03 912.1 910.82 940.45 876.14 929.11 Q917.01 951.25 1000 958 Z"/></g>
+</svg>

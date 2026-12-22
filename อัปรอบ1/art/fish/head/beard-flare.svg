@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="130 67 196 155" data-anchor="199 80" data-anatomy-version="2">
+<title>Branchiostegal membrane · flared beard</title>
+<desc>Expanded dark gill membrane. Preserved body-space pivot199,80. Lowest edge209, about80units beneath the belly.</desc>
+<defs><clipPath id="beard-flare-clip"><path d="M142 82 Q176 91 199 80 Q235 117 282 112 L314 132 C302 174 278 201 246 209 C214 207 179 165 159 123Z"/></clipPath></defs>
+<g id="fill" fill="#ffffff"><path data-anatomy="silhouette" d="M142 82 Q176 91 199 80 Q235 117 282 112 L314 132 C302 174 278 201 246 209 C214 207 179 165 159 123Z"/></g>
+<g id="shade" fill="#000000" clip-path="url(#beard-flare-clip)"><path d="M142 82 Q176 91 199 80 Q235 117 282 112 L314 132 C302 174 278 201 246 209 C214 207 179 165 159 123Z" opacity=".65"/><path opacity=".18" d="M182 111 Q222 146 256 139 L281 124 Q278 177 246 209 C215 199 188 160 182 111Z"/></g>
+<g id="shine" fill="#ffffff" clip-path="url(#beard-flare-clip)"><path opacity=".13" d="M154 91 Q183 105 198 94 Q218 118 248 127 L237 141 Q198 119 180 117Z"/><path opacity=".10" d="M272 143 Q287 137 300 137 Q285 179 256 194 Q276 171 272 143Z"/></g>
+<g id="line" fill="none" stroke="#172e36" stroke-linecap="round" stroke-linejoin="round" clip-path="url(#beard-flare-clip)"><path d="M159 123 C179 165 214 207 246 209 C278 201 302 174 314 132" stroke-width="2.6" opacity=".8"/><path d="M171 111 Q204 174 246 199 M198 116 Q220 169 250 198 M225 125 Q244 169 253 192 M253 131 Q271 161 259 186 M280 131 Q288 153 273 174" stroke-width="1.5" opacity=".45"/></g>
+
+</svg>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="66 -79 88 88" data-anchor="110 -35" data-anatomy-version="2">
+<title>Eye · warm gold-brown iris</title>
+<desc>Eye centre 110,-35; outer radius 40. Fixed-colour art layer.</desc>
+<defs>
+  <radialGradient id="eye-iris" cx="35%" cy="30%" r="72%"><stop stop-color="#ebd193"/><stop offset=".48" stop-color="#ac864a"/><stop offset=".82" stop-color="#6d5032"/><stop offset="1" stop-color="#302c26"/></radialGradient>
+</defs>
+<g id="art">
+  <circle cx="110" cy="-35" r="40" fill="#172e36"/>
+  <circle cx="110" cy="-35" r="35.5" fill="url(#eye-iris)"/>
+  <circle cx="110" cy="-35" r="30.6" fill="none" stroke="#e5c982" stroke-width="1.5" opacity="0.5"/>
+  <path d="M135,-35 144,-34.49" stroke="#473d2b" stroke-width="1.1" opacity="0.45"/><path d="M134.21,-28.78 142.8,-26.05" stroke="#473d2b" stroke-width="1.1" opacity="0.45"/><path d="M131.91,-22.96 139.55,-18.18" stroke="#473d2b" stroke-width="1.1" opacity="0.45"/><path d="M128.22,-17.89 134.43,-11.36" stroke="#473d2b" stroke-width="1.1" opacity="0.45"/><path d="M123.4,-13.89 127.79,-6.02" stroke="#473d2b" stroke-width="1.1" opacity="0.45"/><path d="M117.73,-11.22 120.02,-2.51" stroke="#473d2b" stroke-width="1.1" opacity="0.45"/><path d="M111.57,-10.05 111.63,-1.04" stroke="#473d2b" stroke-width="1.1" opacity="0.45"/><path d="M105.32,-10.44 103.13,-1.7" stroke="#473d2b" stroke-width="1.1" opacity="0.45"/><path d="M99.36,-12.38 95.06,-4.46" stroke="#473d2b" stroke-width="1.1" opacity="0.45"/><path d="M94.06,-15.74 87.94,-9.13" stroke="#473d2b" stroke-width="1.1" opacity="0.45"/><path d="M89.77,-20.31 82.2,-15.43" stroke="#473d2b" stroke-width="1.1" opacity="0.45"/><path d="M86.76,-25.8 78.2,-22.96" stroke="#473d2b" stroke-width="1.1" opacity="0.45"/><path d="M85.2,-31.87 76.21,-31.25" stroke="#473d2b" stroke-width="1.1" opacity="0.45"/><path d="M85.2,-38.13 76.34,-39.77" stroke="#473d2b" stroke-width="1.1" opacity="0.45"/><path d="M86.76,-44.2 78.58,-47.99" stroke="#473d2b" stroke-width="1.1" opacity="0.45"/><path d="M89.77,-49.69 82.8,-55.4" stroke="#473d2b" stroke-width="1.1" opacity="0.45"/><path d="M94.06,-54.26 88.72,-61.52" stroke="#473d2b" stroke-width="1.1" opacity="0.45"/><path d="M99.36,-57.62 95.99,-65.98" stroke="#473d2b" stroke-width="1.1" opacity="0.45"/><path d="M105.32,-59.56 104.13,-68.49" stroke="#473d2b" stroke-width="1.1" opacity="0.45"/><path d="M111.57,-59.95 112.64,-68.9" stroke="#473d2b" stroke-width="1.1" opacity="0.45"/><path d="M117.73,-58.78 120.99,-67.17" stroke="#473d2b" stroke-width="1.1" opacity="0.45"/><path d="M123.4,-56.11 128.65,-63.43" stroke="#473d2b" stroke-width="1.1" opacity="0.45"/><path d="M128.22,-52.11 135.13,-57.9" stroke="#473d2b" stroke-width="1.1" opacity="0.45"/><path d="M131.91,-47.04 140.04,-50.93" stroke="#473d2b" stroke-width="1.1" opacity="0.45"/><path d="M134.21,-41.22 143.05,-42.96" stroke="#473d2b" stroke-width="1.1" opacity="0.45"/>
+  <circle cx="106.5" cy="-35.5" r="23.2" fill="#081c22"/>
+  <circle cx="104.5" cy="-39" r="16" fill="#071318"/>
+  <ellipse cx="97" cy="-48" rx="9.5" ry="6.8" transform="rotate(-30 97 -48)" fill="#ffffff" opacity="0.94"/>
+  <circle cx="119" cy="-19" r="3.1" fill="#ffffff" opacity="0.48"/>
+  <path d="M77 -49 Q87 -72 111 -72" stroke="#f4e4bb" stroke-width="2.2" fill="none" opacity="0.65"/>
+</g>
+</svg>

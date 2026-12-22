@@ -1,0 +1,1001 @@
+{
+  "version": 3,
+  "unitsPerSL": 1000,
+  "collection": "set-3-joint-refinement",
+  "coordinateSystem": {
+    "facing": "left",
+    "yAxis": "down",
+    "lightFrom": "upper-left",
+    "bodyOrigin": [
+      0,
+      0
+    ],
+    "peduncle": [
+      1000,
+      0
+    ],
+    "anchor": "Point inside the SVG in its native viewBox coordinates.",
+    "attachTo": "Target point in body coordinates. Translate each part by attachTo minus anchor; never normalize its viewBox.",
+    "bodyAndFins": "Body, head and non-caudal fins use body coordinates; their attachment translation is zero.",
+    "caudal": "Caudal and its pattern masks use local coordinates. Translate by (1000, 0)."
+  },
+  "layers": {
+    "order": [
+      "fill",
+      "shade",
+      "shine",
+      "line",
+      "root",
+      "pattern",
+      "edge"
+    ],
+    "fill": "white alpha; recolor using source-in; preserve body fade",
+    "shade": "black alpha; multiply",
+    "shine": "white alpha; screen iridescence",
+    "line": "fixed dark ink; no attachment outlines",
+    "root": "white alpha mask; blend BODY pigment onto fin roots",
+    "pattern": "white ray crossbands; screen with iriFin strength",
+    "edge": "white outer 8-12% rim / pelvic white tip; source-atop edge pigment",
+    "art": "fixed-color eyes"
+  },
+  "anatomy": {
+    "revision": 3,
+    "specification": "CODEX_SET2_ANATOMY.md",
+    "minimumRootOverlap": 50,
+    "caudalRootStartBodyX": 940,
+    "bodyTailFade": [
+      960,
+      1012
+    ],
+    "proximalLockFraction": 0.3,
+    "globalTintY": [
+      -300,
+      300
+    ],
+    "finSheetOpacity": 0.93,
+    "scaleCreepUnits": [
+      20,
+      40
+    ],
+    "rootBlend": "Apply body colour through root alpha over fin fill, before shade / shine / pattern / edge / line."
+  },
+  "bodyVariants": {
+    "taphian": {
+      "caudalScaleY": 1
+    },
+    "chon": {
+      "caudalScaleY": 1.05
+    },
+    "krai": {
+      "caudalScaleY": 0.9
+    },
+    "mo": {
+      "caudalScaleY": 1.1
+    }
+  },
+  "fish": {
+    "body": {
+      "taphian": "fish/body/body-taphian.svg",
+      "chon": "fish/body/body-chon.svg",
+      "krai": "fish/body/body-krai.svg",
+      "mo": "fish/body/body-mo.svg"
+    },
+    "caudal": {
+      "wildround": {
+        "frames": [
+          "fish/caudal/wildround-f0.svg",
+          "fish/caudal/wildround-f1.svg",
+          "fish/caudal/wildround-f2.svg",
+          "fish/caudal/wildround-f3.svg"
+        ],
+        "flare": "fish/caudal/wildround-flare.svg",
+        "anchor": [
+          0,
+          0
+        ],
+        "attachTo": [
+          1000,
+          0
+        ],
+        "frameDurationMs": 180,
+        "loop": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "patternReferenceFrame": 0,
+        "layers": [
+          "fill",
+          "shade",
+          "shine",
+          "line",
+          "root",
+          "pattern",
+          "edge"
+        ],
+        "rootOverlap": 60,
+        "proximalLockFraction": 0.3,
+        "spreadDegrees": 130,
+        "flareSpreadDegrees": 140.4,
+        "lengthUnits": 300,
+        "lengthMetric": "maximum-ray-length",
+        "spreadMetric": "terminal-rays"
+      },
+      "plakat": {
+        "frames": [
+          "fish/caudal/plakat-f0.svg",
+          "fish/caudal/plakat-f1.svg",
+          "fish/caudal/plakat-f2.svg",
+          "fish/caudal/plakat-f3.svg"
+        ],
+        "flare": "fish/caudal/plakat-flare.svg",
+        "anchor": [
+          0,
+          0
+        ],
+        "attachTo": [
+          1000,
+          0
+        ],
+        "frameDurationMs": 180,
+        "loop": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "patternReferenceFrame": 0,
+        "layers": [
+          "fill",
+          "shade",
+          "shine",
+          "line",
+          "root",
+          "pattern",
+          "edge"
+        ],
+        "rootOverlap": 60,
+        "proximalLockFraction": 0.3,
+        "spreadDegrees": 160,
+        "flareSpreadDegrees": 172.8,
+        "lengthUnits": 330,
+        "lengthMetric": "maximum-ray-length",
+        "spreadMetric": "terminal-rays"
+      },
+      "hmpk": {
+        "frames": [
+          "fish/caudal/hmpk-f0.svg",
+          "fish/caudal/hmpk-f1.svg",
+          "fish/caudal/hmpk-f2.svg",
+          "fish/caudal/hmpk-f3.svg"
+        ],
+        "flare": "fish/caudal/hmpk-flare.svg",
+        "anchor": [
+          0,
+          0
+        ],
+        "attachTo": [
+          1000,
+          0
+        ],
+        "frameDurationMs": 180,
+        "loop": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "patternReferenceFrame": 0,
+        "layers": [
+          "fill",
+          "shade",
+          "shine",
+          "line",
+          "root",
+          "pattern",
+          "edge"
+        ],
+        "rootOverlap": 60,
+        "proximalLockFraction": 0.3,
+        "spreadDegrees": 180,
+        "flareSpreadDegrees": 194.4,
+        "lengthUnits": 330,
+        "lengthMetric": "maximum-ray-length",
+        "spreadMetric": "terminal-rays"
+      },
+      "veil": {
+        "frames": [
+          "fish/caudal/veil-f0.svg",
+          "fish/caudal/veil-f1.svg",
+          "fish/caudal/veil-f2.svg",
+          "fish/caudal/veil-f3.svg"
+        ],
+        "flare": "fish/caudal/veil-flare.svg",
+        "anchor": [
+          0,
+          0
+        ],
+        "attachTo": [
+          1000,
+          0
+        ],
+        "frameDurationMs": 180,
+        "loop": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "patternReferenceFrame": 0,
+        "layers": [
+          "fill",
+          "shade",
+          "shine",
+          "line",
+          "root",
+          "pattern",
+          "edge"
+        ],
+        "rootOverlap": 60,
+        "proximalLockFraction": 0.3,
+        "spreadDegrees": 100,
+        "flareSpreadDegrees": 108,
+        "lengthUnits": 850,
+        "lengthMetric": "maximum-ray-length",
+        "spreadMetric": "terminal-rays"
+      },
+      "delta": {
+        "frames": [
+          "fish/caudal/delta-f0.svg",
+          "fish/caudal/delta-f1.svg",
+          "fish/caudal/delta-f2.svg",
+          "fish/caudal/delta-f3.svg"
+        ],
+        "flare": "fish/caudal/delta-flare.svg",
+        "anchor": [
+          0,
+          0
+        ],
+        "attachTo": [
+          1000,
+          0
+        ],
+        "frameDurationMs": 180,
+        "loop": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "patternReferenceFrame": 0,
+        "layers": [
+          "fill",
+          "shade",
+          "shine",
+          "line",
+          "root",
+          "pattern",
+          "edge"
+        ],
+        "rootOverlap": 60,
+        "proximalLockFraction": 0.3,
+        "spreadDegrees": 125,
+        "flareSpreadDegrees": 135,
+        "lengthUnits": 600,
+        "lengthMetric": "axial-length",
+        "spreadMetric": "nominal-fan-opening"
+      },
+      "superdelta": {
+        "frames": [
+          "fish/caudal/superdelta-f0.svg",
+          "fish/caudal/superdelta-f1.svg",
+          "fish/caudal/superdelta-f2.svg",
+          "fish/caudal/superdelta-f3.svg"
+        ],
+        "flare": "fish/caudal/superdelta-flare.svg",
+        "anchor": [
+          0,
+          0
+        ],
+        "attachTo": [
+          1000,
+          0
+        ],
+        "frameDurationMs": 180,
+        "loop": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "patternReferenceFrame": 0,
+        "layers": [
+          "fill",
+          "shade",
+          "shine",
+          "line",
+          "root",
+          "pattern",
+          "edge"
+        ],
+        "rootOverlap": 60,
+        "proximalLockFraction": 0.3,
+        "spreadDegrees": 160,
+        "flareSpreadDegrees": 172.8,
+        "lengthUnits": 650,
+        "lengthMetric": "axial-length",
+        "spreadMetric": "nominal-fan-opening"
+      },
+      "halfmoon": {
+        "frames": [
+          "fish/caudal/halfmoon-f0.svg",
+          "fish/caudal/halfmoon-f1.svg",
+          "fish/caudal/halfmoon-f2.svg",
+          "fish/caudal/halfmoon-f3.svg"
+        ],
+        "flare": "fish/caudal/halfmoon-flare.svg",
+        "anchor": [
+          0,
+          0
+        ],
+        "attachTo": [
+          1000,
+          0
+        ],
+        "frameDurationMs": 180,
+        "loop": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "patternReferenceFrame": 0,
+        "layers": [
+          "fill",
+          "shade",
+          "shine",
+          "line",
+          "root",
+          "pattern",
+          "edge"
+        ],
+        "rootOverlap": 60,
+        "proximalLockFraction": 0.3,
+        "spreadDegrees": 180,
+        "flareSpreadDegrees": 194.4,
+        "lengthUnits": 600,
+        "lengthMetric": "maximum-ray-length",
+        "spreadMetric": "terminal-rays"
+      },
+      "overhalfmoon": {
+        "frames": [
+          "fish/caudal/overhalfmoon-f0.svg",
+          "fish/caudal/overhalfmoon-f1.svg",
+          "fish/caudal/overhalfmoon-f2.svg",
+          "fish/caudal/overhalfmoon-f3.svg"
+        ],
+        "flare": "fish/caudal/overhalfmoon-flare.svg",
+        "anchor": [
+          0,
+          0
+        ],
+        "attachTo": [
+          1000,
+          0
+        ],
+        "frameDurationMs": 180,
+        "loop": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "patternReferenceFrame": 0,
+        "layers": [
+          "fill",
+          "shade",
+          "shine",
+          "line",
+          "root",
+          "pattern",
+          "edge"
+        ],
+        "rootOverlap": 60,
+        "proximalLockFraction": 0.3,
+        "spreadDegrees": 200,
+        "flareSpreadDegrees": 216,
+        "lengthUnits": 600,
+        "lengthMetric": "maximum-ray-length",
+        "spreadMetric": "terminal-rays"
+      },
+      "crown": {
+        "frames": [
+          "fish/caudal/crown-f0.svg",
+          "fish/caudal/crown-f1.svg",
+          "fish/caudal/crown-f2.svg",
+          "fish/caudal/crown-f3.svg"
+        ],
+        "flare": "fish/caudal/crown-flare.svg",
+        "anchor": [
+          0,
+          0
+        ],
+        "attachTo": [
+          1000,
+          0
+        ],
+        "frameDurationMs": 180,
+        "loop": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "patternReferenceFrame": 0,
+        "layers": [
+          "fill",
+          "shade",
+          "shine",
+          "line",
+          "root",
+          "pattern",
+          "edge"
+        ],
+        "rootOverlap": 60,
+        "proximalLockFraction": 0.3,
+        "spreadDegrees": 180,
+        "flareSpreadDegrees": 194.4,
+        "lengthUnits": 600,
+        "lengthMetric": "maximum-ray-length",
+        "spreadMetric": "terminal-rays"
+      },
+      "doubletail": {
+        "frames": [
+          "fish/caudal/doubletail-f0.svg",
+          "fish/caudal/doubletail-f1.svg",
+          "fish/caudal/doubletail-f2.svg",
+          "fish/caudal/doubletail-f3.svg"
+        ],
+        "flare": "fish/caudal/doubletail-flare.svg",
+        "anchor": [
+          0,
+          0
+        ],
+        "attachTo": [
+          1000,
+          0
+        ],
+        "frameDurationMs": 180,
+        "loop": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "patternReferenceFrame": 0,
+        "layers": [
+          "fill",
+          "shade",
+          "shine",
+          "line",
+          "root",
+          "pattern",
+          "edge"
+        ],
+        "rootOverlap": 60,
+        "proximalLockFraction": 0.3,
+        "spreadDegrees": 180,
+        "flareSpreadDegrees": 194.4,
+        "lengthUnits": 500,
+        "lengthMetric": "maximum-ray-length",
+        "spreadMetric": "terminal-rays"
+      },
+      "spade": {
+        "frames": [
+          "fish/caudal/spade-f0.svg",
+          "fish/caudal/spade-f1.svg",
+          "fish/caudal/spade-f2.svg",
+          "fish/caudal/spade-f3.svg"
+        ],
+        "flare": "fish/caudal/spade-flare.svg",
+        "anchor": [
+          0,
+          0
+        ],
+        "attachTo": [
+          1000,
+          0
+        ],
+        "frameDurationMs": 180,
+        "loop": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "patternReferenceFrame": 0,
+        "layers": [
+          "fill",
+          "shade",
+          "shine",
+          "line",
+          "root",
+          "pattern",
+          "edge"
+        ],
+        "rootOverlap": 60,
+        "proximalLockFraction": 0.3,
+        "spreadDegrees": 120,
+        "flareSpreadDegrees": 129.6,
+        "lengthUnits": 320,
+        "lengthMetric": "maximum-ray-length",
+        "spreadMetric": "terminal-rays"
+      }
+    },
+    "fins": {
+      "dorsal-short": {
+        "frames": [
+          "fish/fins/dorsal-short-f0.svg",
+          "fish/fins/dorsal-short-f1.svg",
+          "fish/fins/dorsal-short-f2.svg"
+        ],
+        "flare": "fish/fins/dorsal-short-flare.svg",
+        "anchor": [
+          630,
+          -124
+        ],
+        "attachTo": [
+          630,
+          -124
+        ],
+        "frameDurationMs": 180,
+        "loop": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "rootOverlap": 70,
+        "proximalLockFraction": 0.3,
+        "layers": [
+          "fill",
+          "shade",
+          "shine",
+          "line",
+          "root",
+          "pattern",
+          "edge"
+        ]
+      },
+      "dorsal-long": {
+        "frames": [
+          "fish/fins/dorsal-long-f0.svg",
+          "fish/fins/dorsal-long-f1.svg",
+          "fish/fins/dorsal-long-f2.svg"
+        ],
+        "flare": "fish/fins/dorsal-long-flare.svg",
+        "anchor": [
+          630,
+          -124
+        ],
+        "attachTo": [
+          630,
+          -124
+        ],
+        "frameDurationMs": 180,
+        "loop": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "rootOverlap": 70,
+        "proximalLockFraction": 0.3,
+        "layers": [
+          "fill",
+          "shade",
+          "shine",
+          "line",
+          "root",
+          "pattern",
+          "edge"
+        ]
+      },
+      "dorsal-double": {
+        "frames": [
+          "fish/fins/dorsal-double-f0.svg",
+          "fish/fins/dorsal-double-f1.svg",
+          "fish/fins/dorsal-double-f2.svg"
+        ],
+        "flare": "fish/fins/dorsal-double-flare.svg",
+        "anchor": [
+          450,
+          -132
+        ],
+        "attachTo": [
+          450,
+          -132
+        ],
+        "frameDurationMs": 180,
+        "loop": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "rootOverlap": 70,
+        "proximalLockFraction": 0.3,
+        "layers": [
+          "fill",
+          "shade",
+          "shine",
+          "line",
+          "root",
+          "pattern",
+          "edge"
+        ]
+      },
+      "anal-short": {
+        "frames": [
+          "fish/fins/anal-short-f0.svg",
+          "fish/fins/anal-short-f1.svg",
+          "fish/fins/anal-short-f2.svg"
+        ],
+        "flare": "fish/fins/anal-short-flare.svg",
+        "anchor": [
+          370,
+          132
+        ],
+        "attachTo": [
+          370,
+          132
+        ],
+        "frameDurationMs": 180,
+        "loop": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "rootOverlap": 70,
+        "proximalLockFraction": 0.3,
+        "layers": [
+          "fill",
+          "shade",
+          "shine",
+          "line",
+          "root",
+          "pattern",
+          "edge"
+        ]
+      },
+      "anal-long": {
+        "frames": [
+          "fish/fins/anal-long-f0.svg",
+          "fish/fins/anal-long-f1.svg",
+          "fish/fins/anal-long-f2.svg"
+        ],
+        "flare": "fish/fins/anal-long-flare.svg",
+        "anchor": [
+          370,
+          132
+        ],
+        "attachTo": [
+          370,
+          132
+        ],
+        "frameDurationMs": 180,
+        "loop": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "rootOverlap": 70,
+        "proximalLockFraction": 0.3,
+        "layers": [
+          "fill",
+          "shade",
+          "shine",
+          "line",
+          "root",
+          "pattern",
+          "edge"
+        ]
+      },
+      "pelvic-short": {
+        "frames": [
+          "fish/fins/pelvic-short-f0.svg",
+          "fish/fins/pelvic-short-f1.svg",
+          "fish/fins/pelvic-short-f2.svg"
+        ],
+        "flare": "fish/fins/pelvic-short-flare.svg",
+        "anchor": [
+          320,
+          130
+        ],
+        "attachTo": [
+          320,
+          130
+        ],
+        "frameDurationMs": 180,
+        "loop": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "rootOverlap": 70,
+        "proximalLockFraction": 0.3,
+        "layers": [
+          "fill",
+          "shade",
+          "shine",
+          "line",
+          "root",
+          "edge"
+        ]
+      },
+      "pelvic-long": {
+        "frames": [
+          "fish/fins/pelvic-long-f0.svg",
+          "fish/fins/pelvic-long-f1.svg",
+          "fish/fins/pelvic-long-f2.svg"
+        ],
+        "flare": "fish/fins/pelvic-long-flare.svg",
+        "anchor": [
+          320,
+          130
+        ],
+        "attachTo": [
+          320,
+          130
+        ],
+        "frameDurationMs": 180,
+        "loop": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "rootOverlap": 70,
+        "proximalLockFraction": 0.3,
+        "layers": [
+          "fill",
+          "shade",
+          "shine",
+          "line",
+          "root",
+          "edge"
+        ]
+      },
+      "pectoral": {
+        "frames": [
+          "fish/fins/pectoral-f0.svg",
+          "fish/fins/pectoral-f1.svg",
+          "fish/fins/pectoral-f2.svg"
+        ],
+        "flare": "fish/fins/pectoral-flare.svg",
+        "anchor": [
+          300,
+          30
+        ],
+        "attachTo": [
+          300,
+          30
+        ],
+        "frameDurationMs": 180,
+        "loop": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "rootOverlap": 50,
+        "proximalLockFraction": 0.3,
+        "layers": [
+          "fill",
+          "shade",
+          "shine",
+          "line",
+          "root"
+        ]
+      },
+      "pectoral-dumbo": {
+        "frames": [
+          "fish/fins/pectoral-dumbo-f0.svg",
+          "fish/fins/pectoral-dumbo-f1.svg",
+          "fish/fins/pectoral-dumbo-f2.svg"
+        ],
+        "flare": "fish/fins/pectoral-dumbo-flare.svg",
+        "anchor": [
+          300,
+          30
+        ],
+        "attachTo": [
+          300,
+          30
+        ],
+        "frameDurationMs": 180,
+        "loop": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "rootOverlap": 50,
+        "proximalLockFraction": 0.3,
+        "layers": [
+          "fill",
+          "shade",
+          "shine",
+          "line",
+          "root"
+        ]
+      }
+    },
+    "head": {
+      "eye": {
+        "file": "fish/head/eye.svg",
+        "anchor": [
+          110,
+          -35
+        ],
+        "attachTo": [
+          110,
+          -35
+        ],
+        "mode": "fixed-color"
+      },
+      "eye-dead": {
+        "file": "fish/head/eye-dead.svg",
+        "anchor": [
+          110,
+          -35
+        ],
+        "attachTo": [
+          110,
+          -35
+        ],
+        "mode": "fixed-color"
+      },
+      "operculum": {
+        "file": "fish/head/operculum.svg",
+        "anchor": [
+          208,
+          -86
+        ],
+        "attachTo": [
+          208,
+          -86
+        ],
+        "mode": "layered"
+      },
+      "operculum-flare": {
+        "file": "fish/head/operculum-flare.svg",
+        "anchor": [
+          208,
+          -86
+        ],
+        "attachTo": [
+          208,
+          -86
+        ],
+        "mode": "layered"
+      },
+      "beard-flare": {
+        "file": "fish/head/beard-flare.svg",
+        "anchor": [
+          199,
+          80
+        ],
+        "attachTo": [
+          199,
+          80
+        ],
+        "mode": "layered"
+      },
+      "cheek-bars": {
+        "file": "fish/head/cheek-bars.svg",
+        "anchor": [
+          180,
+          40
+        ],
+        "attachTo": [
+          180,
+          40
+        ],
+        "mode": "mask"
+      }
+    },
+    "overlay": {
+      "crescent-wildround": "fish/overlay/crescent-wildround.svg",
+      "butterfly-wildround": "fish/overlay/butterfly-wildround.svg",
+      "crescent-plakat": "fish/overlay/crescent-plakat.svg",
+      "butterfly-plakat": "fish/overlay/butterfly-plakat.svg",
+      "crescent-hmpk": "fish/overlay/crescent-hmpk.svg",
+      "butterfly-hmpk": "fish/overlay/butterfly-hmpk.svg",
+      "crescent-veil": "fish/overlay/crescent-veil.svg",
+      "butterfly-veil": "fish/overlay/butterfly-veil.svg",
+      "crescent-delta": "fish/overlay/crescent-delta.svg",
+      "butterfly-delta": "fish/overlay/butterfly-delta.svg",
+      "crescent-superdelta": "fish/overlay/crescent-superdelta.svg",
+      "butterfly-superdelta": "fish/overlay/butterfly-superdelta.svg",
+      "crescent-halfmoon": "fish/overlay/crescent-halfmoon.svg",
+      "butterfly-halfmoon": "fish/overlay/butterfly-halfmoon.svg",
+      "crescent-overhalfmoon": "fish/overlay/crescent-overhalfmoon.svg",
+      "butterfly-overhalfmoon": "fish/overlay/butterfly-overhalfmoon.svg",
+      "crescent-crown": "fish/overlay/crescent-crown.svg",
+      "butterfly-crown": "fish/overlay/butterfly-crown.svg",
+      "crescent-doubletail": "fish/overlay/crescent-doubletail.svg",
+      "butterfly-doubletail": "fish/overlay/butterfly-doubletail.svg",
+      "crescent-spade": "fish/overlay/crescent-spade.svg",
+      "butterfly-spade": "fish/overlay/butterfly-spade.svg",
+      "torn-1": "fish/overlay/torn-1.svg",
+      "torn-2": "fish/overlay/torn-2.svg",
+      "torn-3": "fish/overlay/torn-3.svg",
+      "egg-spot": "fish/overlay/egg-spot.svg"
+    }
+  },
+  "overlayUsage": {
+    "crescent-*": {
+      "coordinateSpace": "caudal-local",
+      "referenceFrame": 0,
+      "anchor": [
+        0,
+        0
+      ],
+      "attachTo": [
+        1000,
+        0
+      ],
+      "maskMeaning": "white applies pigment",
+      "note": "Create a dark border in code by dilating this white mask; the asset itself stays white."
+    },
+    "butterfly-*": {
+      "coordinateSpace": "caudal-local",
+      "referenceFrame": 0,
+      "anchor": [
+        0,
+        0
+      ],
+      "attachTo": [
+        1000,
+        0
+      ],
+      "outerBandFraction": 0.3,
+      "maskMeaning": "white applies pigment"
+    },
+    "torn-*": {
+      "coordinateSpace": "normalized-fin-bounds",
+      "viewBox": [
+        0,
+        0,
+        1000,
+        1000
+      ],
+      "maskMeaning": "white removes fin pixels; subtract its alpha",
+      "note": "Map the damage mask to the fin bounds, then intersect with the current fin silhouette."
+    },
+    "egg-spot": {
+      "coordinateSpace": "body",
+      "anchor": [
+        345,
+        125
+      ],
+      "attachTo": [
+        345,
+        125
+      ],
+      "maskMeaning": "white applies pigment"
+    },
+    "cheek-bars": {
+      "coordinateSpace": "body",
+      "maskMeaning": "white applies cheek pigment"
+    }
+  },
+  "attachmentOverrides": {},
+  "objects": {},
+  "assetCount": 127
+}
