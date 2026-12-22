@@ -1,0 +1,42 @@
+name: Deploy game to Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Assemble site
+        run: |
+          mkdir -p _site
+          for d in อัปรอบ1 อัปรอบ2 อัปรอบ3; do
+            if [ -d "$d" ]; then cp -r "$d"/. _site/; fi
+          done
+          for f in index.html firebase-config.js; do
+            if [ -f "$f" ]; then cp "$f" _site/; fi
+          done
+          if [ -d art ]; then mkdir -p _site/art && cp -r art/. _site/art/; fi
+          touch _site/.nojekyll
+          echo "files: $(find _site -type f | wc -l)"
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - id: deployment
+        uses: actions/deploy-pages@v4
