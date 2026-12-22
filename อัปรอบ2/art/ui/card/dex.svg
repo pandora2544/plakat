@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-label="Antique betta collector album with illustrated and undiscovered fish, a gold seal and warm lantern">
+<defs>
+  <linearGradient id="dex-room" x2=".2" y2="1"><stop stop-color="#101b36"/><stop offset=".6" stop-color="#1b2a3b"/><stop offset="1" stop-color="#142a37"/></linearGradient>
+  <linearGradient id="dex-desk" x2=".15" y2="1"><stop stop-color="#855636"/><stop offset=".3" stop-color="#66402d"/><stop offset="1" stop-color="#302530"/></linearGradient>
+  <linearGradient id="dex-desk-light" x1="1" y1="0" x2=".1" y2=".85"><stop stop-color="#d79d54" stop-opacity=".25"/><stop offset="1" stop-color="#d79d54" stop-opacity="0"/></linearGradient>
+  <radialGradient id="dex-glow"><stop stop-color="#ffe1a0" stop-opacity=".45"/><stop offset=".35" stop-color="#f6bd58" stop-opacity=".18"/><stop offset="1" stop-color="#d98f34" stop-opacity="0"/></radialGradient>
+  <linearGradient id="dex-gold" x2=".7" y2="1"><stop stop-color="#fff0ac"/><stop offset=".32" stop-color="#f6c443"/><stop offset=".7" stop-color="#c78129"/><stop offset="1" stop-color="#785030"/></linearGradient>
+  <linearGradient id="dex-lantern" x2=".7" y2="1"><stop stop-color="#fff5be"/><stop offset=".35" stop-color="#f9cb60"/><stop offset=".75" stop-color="#d78631"/><stop offset="1" stop-color="#945033"/></linearGradient>
+  <linearGradient id="dex-cloth" x2=".5" y2="1"><stop stop-color="#557068"/><stop offset=".4" stop-color="#314f50"/><stop offset="1" stop-color="#19323d"/></linearGradient>
+  <pattern id="dex-weave" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 1H6M1 0V6" fill="none" stroke="#c5cdb1" stroke-width=".6" opacity=".18"/><path d="M0 4H6M4 0V6" fill="none" stroke="#0c1f37" stroke-width=".7" opacity=".3"/></pattern>
+  <linearGradient id="dex-left-paper" x1="0" y1=".15" x2="1" y2=".65"><stop stop-color="#fff0bd"/><stop offset=".53" stop-color="#e6cf9c"/><stop offset=".88" stop-color="#d3b681"/><stop offset="1" stop-color="#a78358"/></linearGradient>
+  <linearGradient id="dex-right-paper" x1=".1" y1=".6" x2="1" y2=".15"><stop stop-color="#ad8e62"/><stop offset=".13" stop-color="#e6cd98"/><stop offset=".45" stop-color="#f6e6b8"/><stop offset="1" stop-color="#dabb85"/></linearGradient>
+  <linearGradient id="dex-page-edge" x2="0" y2="1"><stop stop-color="#ead6ac"/><stop offset=".7" stop-color="#b69970"/><stop offset="1" stop-color="#6c5747"/></linearGradient>
+  <linearGradient id="dex-palm" x2=".3" y2="1"><stop stop-color="#dec085"/><stop offset=".45" stop-color="#b28a52"/><stop offset="1" stop-color="#73573c"/></linearGradient>
+  <linearGradient id="dex-ribbon" x2="1" y2=".2"><stop stop-color="#f47d59"/><stop offset=".3" stop-color="#d8323a"/><stop offset="1" stop-color="#791f3a"/></linearGradient>
+  <linearGradient id="dex-glass" x2="1" y2=".2"><stop stop-color="#cae7bf" stop-opacity=".43"/><stop offset=".2" stop-color="#559d91" stop-opacity=".36"/><stop offset=".65" stop-color="#164f59" stop-opacity=".67"/><stop offset="1" stop-color="#a1d0ba" stop-opacity=".37"/></linearGradient>
+  <linearGradient id="dex-water" x2=".2" y2="1"><stop stop-color="#36888d" stop-opacity=".6"/><stop offset="1" stop-color="#12374d" stop-opacity=".9"/></linearGradient>
+  <linearGradient id="dex-fin" x2=".5" y2="1"><stop stop-color="#f29c6c"/><stop offset=".4" stop-color="#d8323a"/><stop offset="1" stop-color="#72243b"/></linearGradient>
+  <linearGradient id="dex-label" x2="1" y2=".05"><stop stop-color="#081426" stop-opacity=".97"/><stop offset=".55" stop-color="#091527" stop-opacity=".88"/><stop offset="1" stop-color="#0c1729" stop-opacity="0"/></linearGradient>
+  <linearGradient id="dex-bottom" x2="0" y2="1"><stop stop-color="#081424" stop-opacity="0"/><stop offset="1" stop-color="#071323" stop-opacity=".74"/></linearGradient>
+
+  <linearGradient id="dex-pigment-blue" x2=".3" y2="1"><stop stop-color="#8fb8c9"/><stop offset=".38" stop-color="#3a6eaa"/><stop offset="1" stop-color="#273c67"/></linearGradient>
+  <linearGradient id="dex-pigment-green" x2=".3" y2="1"><stop stop-color="#a6c6a0"/><stop offset=".4" stop-color="#418479"/><stop offset="1" stop-color="#25494f"/></linearGradient>
+  <linearGradient id="dex-pigment-copper" x2=".3" y2="1"><stop stop-color="#f1c18c"/><stop offset=".42" stop-color="#b2764e"/><stop offset="1" stop-color="#764343"/></linearGradient>
+  <radialGradient id="dex-seal-glint" cx=".3" cy=".2" r=".85"><stop stop-color="#fff1b1"/><stop offset=".4" stop-color="#ecc15e"/><stop offset=".76" stop-color="#c28b30"/><stop offset="1" stop-color="#7b4e29"/></radialGradient>
+  <g id="dex-illustrated-fish" stroke="#253240" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M66 -8Q84 -34 103 -30Q118 0 103 30Q83 32 66 8Z"/>
+    <path d="M31 -12Q43 -40 72 -22L66 -10M22 12Q43 37 79 28L68 10Z"/>
+    <path d="M22 11L32 31 37 33 29 13Z"/>
+    <path d="M0 0Q15 -19 39 -16L70 -10Q79 0 70 10L37 17Q15 16 0 0Z"/>
+    <path d="M68 -5L100 -24M70 0H107M68 5L101 24M40 -17L46 -27M48 -17L57 -28M38 17L47 25M51 15L63 25" fill="none" stroke="#e7c18a" stroke-width="1.2" opacity=".65"/>
+    <path d="M20 -12Q30 0 21 12M4 1L12 -1" fill="none" stroke="#253240" stroke-width="1.7"/>
+    <path d="M35 -8q8 0 6 7q-1 5 -7 4m13 -10q8 0 6 7q-1 5 -7 4m13 -10q8 0 6 7q-1 5 -7 4" fill="none" stroke="#efd29e" stroke-width="1" opacity=".5"/>
+    <circle cx="10" cy="-4" r="3.5" fill="#eacb85" stroke-width="1.1"/><circle cx="9.5" cy="-4" r="1.9" fill="#182633" stroke="none"/><circle cx="9" cy="-5" r=".7" fill="#fff2c9" stroke="none"/>
+  </g>
+  <g id="dex-hidden-fish"><path d="M0 0Q14 -17 30 -16Q40 -34 63 -22L63 -13Q83 -36 103 -29Q117 0 103 29Q84 32 65 14L76 29Q47 34 27 17L32 31 25 25 20 13Q6 10 0 0Z" fill="#17242c"/></g>
+  <g id="dex-unknown-mark" fill="none" stroke="#f2d58f" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><path d="M-6 -6C-6 -15 8 -15 8 -7C8 -1 1 -1 1 4V6"/><circle cx="1" cy="12" r="1.8" fill="#f2d58f" stroke="none"/></g>
+</defs>
+<!-- Quiet room; illumination comes from the upper left of the still life. -->
+<path d="M0 0H800V500H0Z" fill="url(#dex-room)"/>
+<g fill="none" stroke="#0a1629" stroke-width="3" opacity=".43"><path d="M77 0V276M175 0V278M273 0V278M371 0V275M469 0V279M567 0V280M665 0V278M763 0V278"/></g>
+<g fill="none" stroke="#a78c65" stroke-width="1" opacity=".08"><path d="M82 0V268M376 0V268M670 0V268M218 62V174M526 31V149M719 137V250"/></g>
+<ellipse cx="350" cy="129" rx="228" ry="215" fill="url(#dex-glow)"/>
+<path d="M0 281Q407 267 800 282V500H0Z" fill="url(#dex-desk)" stroke="#111b30" stroke-width="4"/>
+<path d="M0 283Q408 272 800 283" fill="none" stroke="#d59b5d" stroke-width="3" opacity=".43"/>
+<path d="M0 281H800V500H0Z" fill="url(#dex-desk-light)"/>
+<g fill="none" stroke="#34252a" stroke-width="2.2" opacity=".52"><path d="M0 337Q412 314 800 326M0 404Q426 373 800 397M257 279L190 338M622 278L659 322M181 400L119 500M675 398L725 500"/></g>
+<g fill="none" stroke="#ddb17a" stroke-linecap="round" opacity=".16"><path d="M40 309q62 -6 124 -3m35 -3q45 -5 78 -1M534 299q54 -4 110 0m19 6h75M671 371q48 -4 100 2M476 434q49 -2 79 5M689 453q35 4 72 3" stroke-width="1.4"/><path d="M67 324q18 -5 39 -2m436 122q28 -3 54 2" stroke-width="1"/></g>
+<!-- Lantern, with a wooden frame rather than lettering or an emblem. -->
+<g stroke="#111b30" stroke-linejoin="round" stroke-linecap="round">
+  <path d="M306 0V54" fill="none" stroke="#9e855a" stroke-width="2"/>
+  <path d="M296 53q-4 -22 10 -24q14 2 10 24" fill="none" stroke="#bd9657" stroke-width="3"/>
+  <path d="M282 66Q276 86 281 121L288 139Q306 147 324 139L332 121Q337 86 330 66Z" fill="url(#dex-lantern)" stroke-width="3"/>
+  <path d="M290 69q-7 35 4 67M306 67v73M321 69q7 35 -3 67" fill="none" stroke="#b67834" stroke-width="1.7" opacity=".56"/>
+  <path d="M278 59Q306 49 334 59L332 70Q306 65 280 70Z" fill="#694d39" stroke-width="3"/>
+  <path d="M286 136Q306 141 326 136L326 146H286Z" fill="#584233" stroke-width="3"/>
+  <path d="M290 57Q306 53 323 57" fill="none" stroke="#e7be72" stroke-width="2"/>
+  <path d="M291 80q-3 21 0 35" fill="none" stroke="#fff5c7" stroke-width="5" opacity=".65"/>
+  <path d="M306 147v18m-4 -7v11m8 -11v11" fill="none" stroke="#d7a343" stroke-width="2"/>
+</g>
+<!-- Antique cloth binding and an unwritten collector album. -->
+<ellipse cx="589" cy="394" rx="196" ry="34" fill="#091625" opacity=".48"/>
+<path d="M421 250Q489 221 567 246Q649 202 737 217L764 364Q666 354 588 406Q507 376 436 400Z" fill="url(#dex-cloth)" stroke="#111b30" stroke-width="4" stroke-linejoin="round"/>
+<path d="M421 250Q489 221 567 246Q649 202 737 217L764 364Q666 354 588 406Q507 376 436 400Z" fill="url(#dex-weave)"/>
+<path d="M428 254Q490 229 567 252Q646 210 731 224L756 360Q666 353 588 399Q507 371 442 392Z" fill="none" stroke="#9fbcad" stroke-width="1.2" stroke-dasharray="3 5" opacity=".54"/>
+<path d="M440 373Q514 359 585 384Q666 340 747 343L749 356Q666 352 586 399Q512 372 442 389Z" fill="url(#dex-page-edge)" stroke="#604d40" stroke-width="1.6" stroke-linejoin="round"/>
+<g fill="none" stroke="#877251" stroke-width=".9" opacity=".64"><path d="M443 379Q515 366 586 390Q666 345 748 348M443 384Q514 370 586 395Q667 349 748 352"/></g>
+<path d="M575 322Q589 359 591 393L604 438 593 432 585 445 578 399Q579 364 568 327Z" fill="url(#dex-ribbon)" stroke="#68233b" stroke-width="1.5" stroke-linejoin="round"/>
+<path d="M582 396L595 431" fill="none" stroke="#f4ac7d" stroke-width="1.7" opacity=".52"/>
+<path d="M431 249Q496 229 567 251L587 391Q512 365 444 385Z" fill="url(#dex-left-paper)" stroke="#715c45" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M567 251Q644 213 728 230L750 351Q663 346 587 391Z" fill="url(#dex-right-paper)" stroke="#715c45" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M435 251Q497 233 561 253M574 252Q644 220 723 233" fill="none" stroke="#fff3cf" stroke-width="2" opacity=".7"/>
+<path d="M567 252Q577 316 587 390" fill="none" stroke="#856b49" stroke-width="2.4"/>
+<path d="M572 254Q581 313 591 381" fill="none" stroke="#fff0c5" stroke-width="1.4" opacity=".64"/>
+<path d="M444 380Q513 362 581 385M594 384Q664 344 745 348" fill="none" stroke="#f5e5bc" stroke-width="1.4" opacity=".68"/>
+<path d="M708 229Q719 237 733 252L728 230Z" fill="#e8d19e" stroke="#b19469" stroke-width="1.1" stroke-linejoin="round"/>
+<path d="M709 230Q721 233 728 230" fill="none" stroke="#fff4d0" stroke-width="1.3"/>
+<path d="M437 391L441 399 459 396M747 357L761 362 757 344" fill="none" stroke="#cca15a" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+<!-- Six mounted illustrations. Question marks are vector symbols, with no font or lettering. -->
+<path d="M447 257Q500 249 553 261L558 291Q502 279 450 287Z" fill="#8d6944" fill-opacity=".095" stroke="#9d7b51" stroke-width="1.2" stroke-linejoin="round"/><g transform="translate(462 272) rotate(4)"><use href="#dex-illustrated-fish" transform="scale(.72 .39)" fill="url(#dex-fin)"/></g>
+<path d="M451 298Q505 291 560 303L565 335Q509 322 454 329Z" fill="#8d6944" fill-opacity=".095" stroke="#9d7b51" stroke-width="1.2" stroke-linejoin="round"/><g transform="translate(467 313) rotate(5)"><use href="#dex-hidden-fish" transform="scale(.72 .39)" opacity=".9"/><use href="#dex-unknown-mark" transform="translate(39 -1) scale(.8)"/></g>
+<path d="M455 340Q511 333 566 348L571 377Q515 363 458 370Z" fill="#8d6944" fill-opacity=".095" stroke="#9d7b51" stroke-width="1.2" stroke-linejoin="round"/><g transform="translate(469 354) rotate(6)"><use href="#dex-illustrated-fish" transform="scale(.72 .39)" fill="url(#dex-pigment-green)"/></g>
+<path d="M588 253Q646 230 716 237L721 267Q651 262 593 283Z" fill="#8d6944" fill-opacity=".095" stroke="#9d7b51" stroke-width="1.2" stroke-linejoin="round"/><g transform="translate(609 264) rotate(-7)"><use href="#dex-illustrated-fish" transform="scale(.72 .39)" fill="url(#dex-pigment-blue)"/></g>
+<path d="M594 294Q654 272 723 278L729 308Q659 303 599 324Z" fill="#8d6944" fill-opacity=".095" stroke="#9d7b51" stroke-width="1.2" stroke-linejoin="round"/><g transform="translate(614 306) rotate(-7)"><use href="#dex-illustrated-fish" transform="scale(.72 .39)" fill="url(#dex-pigment-copper)"/></g>
+<path d="M601 334Q660 313 730 319L736 346Q668 343 605 367Z" fill="#8d6944" fill-opacity=".095" stroke="#9d7b51" stroke-width="1.2" stroke-linejoin="round"/><g transform="translate(621 347) rotate(-7)"><use href="#dex-hidden-fish" transform="scale(.72 .39)" opacity=".9"/><use href="#dex-unknown-mark" transform="translate(39 -1) scale(.8)"/></g>
+<g transform="translate(726 363) rotate(10)">
+ <ellipse cx="2" cy="3" rx="25" ry="22" fill="#41372a" opacity=".32"/>
+ <path d="M0 -24L6 -21 12 -22 15 -16 21 -13 20 -7 25 -2 22 4 23 10 17 14 15 20 8 20 2 24 -4 21 -11 22 -15 16 -21 12 -20 5 -24 -1 -21 -7 -22 -13 -15 -16 -12 -22 -5 -21Z" fill="url(#dex-seal-glint)" stroke="#775124" stroke-width="1.7" stroke-linejoin="round"/>
+ <circle r="16.7" fill="none" stroke="#a6742b" stroke-width="1.2"/>
+ <circle r="14" fill="none" stroke="#ffe8a2" stroke-width=".8" opacity=".7"/>
+ <path d="M-10 -1Q-3 -10 6 -4L12 -10 11 8 5 4Q-4 10 -10 -1ZM-3 -4Q1 0 -3 5M6 -4V4" fill="#c68e35" stroke="#8d6128" stroke-width="1.2" stroke-linejoin="round"/><circle cx="-6" cy="-1" r="1.2" fill="#8d6128"/>
+ <path d="M-15 -8Q-9 -20 3 -18" fill="none" stroke="#fff2bd" stroke-width="2.3" stroke-linecap="round" opacity=".7"/>
+</g>
+<!-- Calm lower-left title area, matching the existing card set. -->
+<path d="M0 323Q228 302 466 365V500H0Z" fill="url(#dex-label)"/>
+<path d="M0 350H800V500H0Z" fill="url(#dex-bottom)"/>
+</svg>
